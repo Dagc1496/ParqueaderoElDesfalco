@@ -30,6 +30,6 @@
   <ItemGroup>
     <PackageReference Include="Realm" Version="4.1.0" />
     <PackageReference Include="Autofac" Version="4.9.4" />
-    <PackageReference Include="AutoMapper" Version="9.0.0" />
+    <PackageReference Include="AutoMapper" Version="15.1.1" />
   </ItemGroup>
 </Project>
